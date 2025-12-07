@@ -1,0 +1,6 @@
+flask==3.0.3
+flask-cors==4.0.0
+pillow==12.0.0  # Fixed for 3.13; supports up to 3.14
+opencv-python==4.10.0.84  # Updated; wheels for 3.13
+numpy==2.1.1  # Modern; avoids old compat issues
+requests==2.32.3
